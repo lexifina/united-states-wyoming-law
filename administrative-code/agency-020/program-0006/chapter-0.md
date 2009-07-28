@@ -1,151 +1,1059 @@
-# Chapter 0: Appendix B (formerly under DocID # 3017)
+# Chapter 0: Appendix 4A
 
-APPENDIX B
+DEPARTMENT OF ENVIRONMENTAL QUALITY
 
-WILDLIFE MONITORING REQUIREMENTS FOR
+LAND QUALITY DIVISION
 
-SURFACE COAL MINING OPERATIONS
+CHAPTER 4, APPENDIX 4A
 
-INTRODUCTION
+A. Evaluation of Shrub Density
 
-Procedures specified in this Appendix are required for surface coal mining operators per Chapter 2, Section 2(b)(vi)(B) and Chapter 4, Section 2(r)(iv) of the WDEQ/LQD Rules and Regulations. The requirements herein shall become effective January 1 following filing with the Wyoming Secretary of State. The monitoring procedures specified in this Appendix are applicable to surface coal mines. Operators disturbing less than 640 acres of land may request a reduced level of monitoring through submittal of a wildlife monitoring plan to be reviewed and approved by the regulatory authority prior to implementation.
+Introduction
 
-Permission for significant departures from this Appendix shall be requested by formal proposal to the LQD. Proposed alternatives will be reviewed by the appropriate wildlife agencies prior to approval and implementation. Alternative methods which are equally effective as those recommended in this Appendix will be given due consideration and may be approved by the Administrator. Specific procedures in this Appendix may be waived by the Administrator where the operator affirmatively demonstrates that the impact cannot occur or is not a reasonable concern during the life of the mine. The type and amount of monitoring may be modified depending upon the wildlife species and habitats on and adjacent to the permit area, the size of the area to be affected over the mine life, and site- specific problems.
+All “eligible lands”, as defined in Chapter 1, Section 2(am), shall be subject to the standard. Except where a lesser density is justified by premining conditions, at least 20 percent of the eligible land shall be restored to shrub patches supporting an average density of one shrub per square meter.
 
-Operators with overlapping monitoring areas shall coordinate their monitoring programs to eliminate duplication. Though not required, operators should consider coordinated and consolidated monitoring efforts with neighboring mines in order to assure the collection of meaningful and comparable data. Qualified wildlife professionals must be utilized for the collection and analysis of data in order to assure accuracy and consistency. Each mine's annual report to the LQD shall include the monitoring data and analysis specified by this Appendix. Data comparisons should consider all years since the onset of data collection, though only the data for the current year and the four previous years need be presented in the annual report. Data analysis procedures and standardized reporting shall be in a form acceptable to the Administrator. The Administrator will strive to ensure the timely review of wildlife monitoring data provided in annual reports to the LQD and the cumulative analysis of monitoring data from all operators.
+The postmining areal extent of shrub patches and specific shrub density(ies) shall be based on the original premining shrub densities in each vegetation community and the percentage each community contributes to the total eligible land existing in the original permit area and any lands added to the permit area through the amendment process.
 
-Appendix B
+Premine community(ies) identified and sampled during the baseline studies shall serve as the target for bond release unless otherwise approved by the Administrator.
 
-Table of Contents
+For bond release purposes, the average postmine total density and species specific density(ies) shall be at least 90 percent of the calculated criteria for the applicable standard.
 
-MONITORING REQUIREMENTS AND METHODOLOGIES B-3
+CALCULATING THE REQUIRED POSTMINE DENSITY AND SPECIES COMPOSTION
 
-A. Big Game Seasonal Habitat Use
+In order to calculate density and composition, the following must be identified:
 
-Seasonal Distribution and Habitat Affinity B-3
+1. Areal extent and premining total density of eligible land by vegetation community;
 
-Climatological Information B-3
+2. Relative density for each species;
 
-Range Conversions B-4
+3. Dominant premine species which then becomes the target postmine species;
 
-Mortalities and Concentration Buildups B-4
+4. Density of target postmine species using the formula D[1/( N 1)] ;
 
-B. Upland Gamebird Brood Counts and Lek Attendance Surveys
+5. Allowable density of postmining residual species; and
 
-Lek Searches B-4
+6. Acceptable residual species.
 
-Lek Attendance Surveys B-5
+* D is the postmining total shrub density. When D is less than 1.00, the density of the target postmining species is reduced proportionately. N is the number of primary premining shrub and subshrub species.
 
-Brood Habitat Surveys B-5
+Identification of available options
 
-Measures of Disturbance B-5
+Option | Identification | Premine
 
-C. Raptor Production
+I | Reduced permit-wide full shrub standard | 20%@ 1/ M 2
 
-Nest Status and Production Success B-6
+Reduced permit-wide full shrub standard
 
-Measures of Disturbance B-6
+II | Permit-wide full shrubstandard | 20%@ 1/ M 2
 
-Prey Abundance Indices B-7
+III | Community-specific full shrub standard | No restrictions
 
-Permit Term Mitigation Plan B-7
+IV | Community-specific full and subshrub standard | No restriction – add subshrubs
 
-D. Migratory Birds of High Federal Interest B-7
+
 
-E. Federally Listed Threatened and Endangered Species
+The operator shall select one option only for bond release purposes within each permit or amendment area.
 
-Bald Eagles B-7
+Option I: Permit-wide full shrub density standard; reduction in areal extent; composition based on premining full shrub density only (see Figure 1 for an illustration of this Option). For bond release purposes, no more than two separate acreage/density standards shall be used.
 
-Black-Footed Ferrets B-8
+1. Reductions in areal extent and shrub density shall be appropriate when the premining vegetation community(ies) supporting at least one shrub per square meter comprised less than 20 percent of the eligible land. The percentage this community contributed to the total eligible land would then become the percentage of the postmining landscape that is required to support one shrub per square meter. The remainder of the postmining 20 percent areal extent of shrub patches shall be required to support shrubs at a density equaling the next highest density existing in a premining community.
 
-MONITORING REQUIREMENTS AND METHODOLOGIES
+2. Compute the relative premining dominance of full shrub species based on
 
-A. Big Game Seasonal Habitat Use
+a weighted average of the percent areal extent of all vegetation communities and their associated full shrub species present within the eligible land. In this instance, one shrub patch seed mixture will be developed for the entire 20 percent areal extent.
 
-Seasonal Distribution and Habitat Affinity
+3. From the information calculated in step 2. above, identify the dominant premine full shrub species. This species then becomes the target postmine species within the postmine shrub patches.
 
-One aerial survey and one ground survey shall be conducted between January 1 and mid-March each year. Aerial surveys are primarily for pronghorn and ground surveys for deer. However, all big game should be recorded in all surveys. The ground survey shall be conducted as soon as practical after the aerial survey. The aerial survey should be conducted on a clear day with 100 percent snow cover (optimum conditions). Where actual snow cover conditions deviate from the optimum due to areas continually blowing free of snow, it would be acceptable to conduct the survey with less than 100 percent snow cover (but not less than 80 percent snow cover). Deviation from optimum conditions reduces data quality and, therefore, the operator should use discretion in selecting the best survey conditions. Aerial surveys shall be conducted at constant altitude from a light, high wing aircraft with one or two observers. The survey area shall be covered by flying north-south transects spaced at 1/2 mile intervals if there is one observer or 1 mile intervals if there are two observers.
+4. Compute the minimum density that the postmining target shrub (identified in step 3. above) must meet in order to achieve bond release under the standard. This is accomplished by applying the following equation: D[1/( N 1)]
 
-If appropriate snow cover conditions have not developed by the first of March, the aerial survey shall then be conducted either under minimal snow cover conditions (0-20 percent) or near complete (80-100 percent) snow cover. Again, the operator should use discretion in selecting appropriate survey conditions. If neither of these snow cover conditions develop by mid-March, the aerial survey should not be conducted for that year and only the ground survey would be necessary. In addition to the winter surveys, one ground survey shall be conducted in April, early June and August; all big game should be recorded in these surveys. Surveys shall cover the permit area and 2 mile perimeter. Ground routes should allow visual coverage of the entire study area, and the same routes must be utilized each survey to the extent possible.
+D is the postmining total shrub density (D is always ≤ 1.00). N is the number of primary shrub species existing in the premining communities as identified in step 2. above. Primary shrub species shall be defined as full shrub species which comprise at least 10 percent of the relative density of full shrubs. All primary shrub species shall be included in the shrub patch seed mixture.
 
-Climatological Information
+5. The postmining residual density is calculated by subtracting the minimum required density of the target species from the total required density.
 
-The relative severity of each winter must be determined to evaluate how big game respond to mining and reclamation during average to extreme winter conditions. A daily weather record (snow depths, minimum and average temperatures, wind velocities) must be obtained from the nearest NOAA weather station or a continuous recording station on or near the permit area. Data must cover the period from November through mid- March and must be provided to the LQD in each annual report. Additionally, each mine must note snow cover trends preceding the winter aerial survey. Areas where deep snow persistently accumulates, covering forage and/or precluding big game movement, must be sketched on a map.
+6. Residual density may be comprised of any premining primary species and any other approved full shrub species. In addition, the following subshrub species may be counted towards up to one half of the residual density.
 
-Range Conversions
+Artemisia frigida fringed sagewort
 
-Each mine operator shall obtain seasonal range maps from the Wyoming Game and Fish Department (WGFD) for big game species present on the permit area. Range delineations must be superimposed on a mine plan map and the total area affected over the mine life must be calculated and the incremental amount affected each year reported.
+Atriplex gardneri/gordonii Gardners saltbush
 
-Mortalities and Concentration Buildups
+Ceratoides lanata winterfat
 
-Each mine operator must maintain a record of big game mortalities including fence entanglements, vehicular collisions, and other deaths. Winter mortalities shall be estimated each spring from observations incidental to surveys and other mine activities. Species, date, and probably cause of mortality should be recorded, and a cumulative record must be submitted in each annual report.
+Artemisia pedatifida birdfoot sagewort
 
-Any sudden concentration buildups or apparent migration blocks must be reported immediately to local WGFD personnel and should be described in each annual report.
+Artemisia spinescens bud sagewort
 
-B. Upland Gamebird Brood Counts and Lek Attendance Surveys
+FIGURE 1
 
-Lek Searches
+OPTION I: PERMIT-WIDE SHRUB DENSITY, REDUCTION OF DENSITY POSSIBLE COMPOSITION BASED ON FULL SHRUBS
 
-All suitable lek habitat on the term of permit area and a one-mile perimeter must be searched for new leks at least once each spring. Every third year, searches must cover the entire permit area and its one-mile perimeter. Lek searches shall be conducted from late March through April by driving roads and stopping frequently (at no greater than one mile intervals) to scan and listen for displaying sounds. During annual attendance surveys at known leks, any new leks discovered shall be noted.
+Note: No reduction of density is possible when 20 percent or more of the eligible acreage supports a premining total shrub density of over 1 shrub per square meter.
 
-Complete coverage must be achieved by ground surveys. Aerial surveys are ineffective for sharptail grouse leks, but may be used to augment ground surveys for sage grouse leks. Searches shall be conducted between dawn and 1 hour after sunrise. When display or breeding activity is noted at a site during a lek search, that site must be checked two more times during the breeding season.
+TABLE 1
 
-Lek Attendance Surveys
+Vegetation Community | Number of Acres Affected Following Rule Approval | Percent Eligible Acreage | Premining Total Shrub Density per m2 (1) | Premining Total Shrub Number
 
-At each known lek, a minimum of three attendance counts must be conducted during April through early May. Attendance counts shall be conducted from 1/2 hour before to 1/2 hour after sunrise, separated by 7 to 10 day intervals. Peak male attendance shall be determined using repeated counts until the observer is confident in the count. The number of females observed shall also be recorded. Each annual report must include a complete record of the status and history of all leks, including those which have been destroyed or have become inactive.
+Number of Acres
 
-Brood Habitat Surveys
+Affected Following Rule Approval
 
-Permanent walking routes shall be established along edges of all native drainages, subirrigated meadows, and other mesic sites within the permit area, totalling up to 3,000 meters (1.86 mi.). Similar transects totalling up to 3,000 meters shall be established on reclamation as soon as revegetated bottomlands and drainages become available. During July each year, all routes shall be surveyed twice within a week period. Weather conditions should be calm, clear, and dry. All grouse observed shall be classified as adult males, adult females, or juveniles. Results must be expressed as number of individuals observed per 1,000 meters. Although transects within native habitats will be eliminated as mining progresses, results prior to disturbance will establish baseline brood densities. These will afford a basis for evaluating grouse recovery on reclaimed surfaces.
+Premining Total Shrub
 
-Measures of Disturbance
+Density per m2 (1)
 
-To evaluate effects of visual and auditory disturbance, operators shall measure the linear distance from each lek to the closest known, regular human or equipment activity during each breeding season. The presence or absence of direct line of sight must also be noted. Habitat alteration must be calculated annually as the cumulative disturbed acreage of each habitat type and the cumulative acreage of permanent reclamation (classified as upland or bottomland) .
+Premining Total
 
-C. Raptor Production
+Shrub Number
 
-Nest Status and Production Success
+Mixed Shrubland | 364.00 | 18.2 | 1.20 | 1,767,730
 
-On or before mid-February, surveys for golden eagle and great horned owl nests shall be initiated within 2 mile of existing mining activities and those activities proposed for the coming year. It is advantageous to document early courtship behavior in potential conflict situations because once eggs are laid, mitigation options become restricted.
+Upland Grassland | 1506.00 | 75.3 | 0.80 | 4,875,826
 
-In addition, three thorough surveys covering the entire permit area and a one mile perimeter must be conducted within the following time frames. The first shall be conducted during March to locate golden eagle and great horned owl nests. A second survey shall be conducted in April to locate nests of most other species. A third survey shall be conducted from mid- May through mid-June to locate new raptor nests and to check the status of all known nests.
+Scoria Grassland | 80.00 | 4.0 | 0.30 | 97,128
 
-Follow-up visits to previously identified nests, as necessary, shall be timed to facilitate documentation of occupied territories, nest building, incubation and fledging success according to the biology of the species present and variations in breeding chronology among study areas.
+Drainage Bottomland | 50.00 | 2.5 | 0.20 | 40,470
 
-Nest checks during all periods should be brief and conducted from a distance to avoid flushing incubating raptors from their nests. Once an active nest is identified, productivity checks shall be conducted to determine the number of young fledged from the nest. The status and productivity of all nests are to be reported annually.
+Pastureland (2) | 300.00 | n/a | n/a | n/a
 
-Measures of Disturbance
+Total Eligible Acreage                2000.00                                Premining No. of Shrubs 6,781,153 Total Acreage                     2300.00 % Eligible/Total                    86.96 _____________________________ (1) When the permit-wide standard is applied, premining density may be calculated from full shrubs only. (2) Pastureland excluded by regulation
 
-The linear distance of each nest site (active or not) from the nearest known, regular human or equipment activity must be determined each breeding season. Note must be made whether a direct line of sight exists between the nest and the activity (recorded as presence or absence of visual barrier). If the nearest activity is unrelated to mine operations, this should be noted. A record of all nests, including those which have been destroyed, and their histories must be updated and submitted annually. Deteriorated nests which are not in reusable condition should also be indicated. All nest locations must be shown on a wildlife monitoring map.
+Total Eligible Acreage 2000.00 Premining No. of Shrubs 6,781,153
 
-Prey Abundance Indices: Lagomorphs
+Total Acreage 2300.00
 
-Lagomorph monitoring shall be accomplished with either walking or driving transects of sufficient length to achieve an adequate sample. Consistent methods must be maintained over all areas surveyed, and over time. As representative acreages of different reclamation types become available, additional transects shall be established in these types.
+% Eligible/Total 86.96
 
-Permit Term Mitigation Plan
+_____________________________
 
-Prior to permit approval and each subsequent renewal or major amendment or revision, the operator must consult the U.S. Fish and Wildlife Service (USFWS) to develop (or update) a raptor management plan. The outcome of this consultation, along with a USFWS letter of approval, shall be included within the application document. The "take" of a raptor nest with eggs or young should be considered only when no other alternative exists and after obtaining a special purpose permit from the USFWS and the necessary scientific permit from the WGFD. Results of monitoring and mitigation stipulations shall be included in applicable annual reports to the LQD.
+(1) When the permit-wide standard is applied, premining density may be calculated from full shrubs only.
 
-D. Migratory Birds of High Federal Interest
+(2) Pastureland excluded by regulation
 
-Surveys for Migratory Birds of High Federal Interest (MBHFI) must be conducted in accordance with the operator's MBHFI plan as approved by the USFWS. Date and location of each MBHFI sighting, as well as habitat and activity, must be reported to the LQD in annual reports.
+TABLE 2
 
-E. Federally Listed Threatened and Endangered Species
+Postmining          D*     Density     Density of        20% Relative Premining              Total           (1/N+1)     of      Approved      Acreage    Number of Density for Primary Shrubs          Shrub     N      Density of  Residual     Subshrubs    Reclaimed    Shrubs (≥ 10% Relative Density)         Density m2          Dominant   Shrubs     per m2      with      Established D*            per m2     per m2              Shrubs
 
-All observations of threatened and endangered species must be reported promptly to the regulatory authority as required in Chapter 4, Section (r)(i)(E), unless otherwise specified by the USFWS.
+Postmining D* Density Density of 20%
 
-Bald Eagles
+Relative Premining Total (1/N+1) of Approved Acreage Number of
 
-If a bald eagle roost occurs on the permit area or within accessible portions of a one-mile perimeter, three counts of eagle attendance at the roost must be made from January through mid-March. Roost counts must be separated by at least two weeks.
+Density for Primary Shrubs Shrub N Density of Residual Subshrubs Reclaimed Shrubs
 
-If suitable roost habitat (large riparian tree groves, wooded canyons) occurs on or near the permit area, one annual survey for new roosts must be conducted in January or February. Coverage must include the permit area and one-mile perimeter. Searches must be started at dawn and end no later than two hours after sunrise. These searches can be conducted by personnel on the ground or from a light airplane.
+(≥ 10% Relative Density) Density m2 Dominant Shrubs per m2 with Established
 
-Results or roost counts and searches must be reported to the LQD and locations of roosts must be shown on a wildlife monitoring map.
+D* per m2 per m2 Shrubs
 
-Black-footed Ferrets
+Big      Rubber    Douglas Sagebrush  Rabbitbrush  Rabbitbrush n/a       n/a       n/a     n/a      n/a      n/a       n/a      n/a         n/a       n/a n/a       n/a       n/a     n/a      n/a      n/a       n/a      n/a         n/a       n/a n/a       n/a       n/a     n/a      n/a      n/a       n/a      n/a         n/a       n/a n/a       n/a       n/a     n/a      n/a      n/a       n/a      n/a         n/a       n/a 0.43      0.13      0.21 ← Numbers are weighted average relative density from Table 3
 
-Searches for black-footed ferrets will be limited to prairie dog colonies on the permit area. A search must be conducted within one year before beginning disturbance of a colony. Ferret searches must be led by an individual certified by the USFWS. Procedures described in the BLM Handbook of Methods for Locating Black-Footed Ferrets and the most recent USFWS guidelines must be followed. Prior to conducting a search, the USFWS Regional Endangered Species Office must be contacted to verify procedures.
+Big Rubber Douglas
 
-Results of each survey must be submitted to OSM and USFWS for review and clearance. A copy of survey results must be sent to the WDEQ/LQD for review. Copies of ferret survey reports and associated correspondence must be included in the annual report to the LQD.
+Sagebrush Rabbitbrush Rabbitbrush
+
+n/a n/a n/a n/a n/a n/a n/a n/a n/a n/a
+
+n/a n/a n/a n/a n/a n/a n/a n/a n/a n/a
+
+n/a n/a n/a n/a n/a n/a n/a n/a n/a n/a
+
+n/a n/a n/a n/a n/a n/a n/a n/a n/a n/a
+
+0.43 0.13 0.21 ← Numbers are weighted average relative density from Table 3
+
+Dominant Species for this Option: BIG SAGEBRUSH Reduced Permit-wide Standard 18.2% at 1/m2 1.00 3 0.25 0.375 0.375 1.8% at 0.8/m2 0.80 3 0.20 0.300 0.300 364.00        1,473,108 36.00           116,554 20 percent of eligible lands     400.00 Postmining No. of Shrubs           1,589,662 | Reduced Permit-wide Standard |  | 18.2% at 1/m2 1.00 3 0.25 0.375 0.375 1.8% at 0.8/m2 0.80 3 0.20 0.300 0.300 | 364.00        1,473,108 36.00           116,554
+
+Dominant Species for this Option: BIG SAGEBRUSH
+
+Reduced Permit-wide Standard | 
+
+18.2% at 1/m2 1.00 3 0.25 0.375 0.375 1.8% at 0.8/m2 0.80 3 0.20 0.300 0.300 | 364.00        1,473,108 36.00           116,554
+
+18.2% at 1/m2 1.00 3 0.25 0.375 0.375
+
+1.8% at 0.8/m2 0.80 3 0.20 0.300 0.300
+
+364.00 1,473,108
+
+36.00 116,554
+
+20 percent of eligible lands 400.00
+
+Postmining No. of Shrubs 1,589,662
+
+* D = Postmining Total Shrub Density (e.g. 0.8 * [1/(3+1)] = 0.20)
+
+TABLE 3 – Option I, Figure 1 continued
+
+Relative Density Information for Species Note: Relative density is calculated by number of individuals of each species divided by total number of individuals. The value of the dominant species for each type is shaded
+
+Relative Density Information for Species
+
+Note: Relative density is calculated by number of individuals of each species divided by total number of individuals.
+
+The value of the dominant species for each type is shaded
+
+Mixed Shrubland Upland Grassland Scoria Grassland Drainage Bottomland Weighted Average Relative Density** Silver sagebrush 0.06 0.28 0.02 Big sagebrush 0.63 0.39 0.35 0.11 0.43 Fourwing saltbush 0.03 0.02 Black sagebrush 0.06 0.18 0.05 Rubber rabbitbrush 0.19 0.13 0.13 Douglas rabbitbrush 0.27 0.18 0.21 Wax currant 0.05 0.00 Skunkbrush sumac 0.12 0.20 0.03 Greasewood 0.61 0.02 Common snowberry 0.12 0.04 0.09 Full Shrub Total 1.00 1.00 1.00 1.00 1.00 Fringed sagewort* 0.21 0.03 0.06 Gardner’s saltbush* 0.28 0.21 Winterfat* 0.08 0.00 All Full Shrubs/m2* 1.20      0.80      0.30       0.20 * excludes these subshrubs, which are not allowed to be included in Option I, II or III. ** Calculated by summing across communities the individual species density times the percent eligible acreage of each community divided by 100 |  | Mixed Shrubland | Upland Grassland | Scoria Grassland | Drainage Bottomland | Weighted Average Relative Density** | Silver sagebrush | 0.06 |  |  | 0.28 | 0.02 | Big sagebrush | 0.63 | 0.39 | 0.35 | 0.11 | 0.43 | Fourwing saltbush |  | 0.03 |  |  | 0.02 | Black sagebrush |  | 0.06 | 0.18 |  | 0.05 | Rubber rabbitbrush | 0.19 | 0.13 |  |  | 0.13 | Douglas rabbitbrush |  | 0.27 | 0.18 |  | 0.21 | Wax currant |  |  | 0.05 |  | 0.00 | Skunkbrush sumac | 0.12 |  | 0.20 |  | 0.03 | Greasewood |  |  |  | 0.61 | 0.02 | Common snowberry |  | 0.12 | 0.04 |  | 0.09 | Full Shrub Total | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | Fringed sagewort* | 0.21 | 0.03 |  |  | 0.06 | Gardner’s saltbush* |  | 0.28 |  |  | 0.21 | Winterfat* |  |  |  | 0.08 | 0.00
+
+ | Mixed Shrubland | Upland Grassland | Scoria Grassland | Drainage Bottomland | Weighted Average Relative Density**
+
+Mixed
+
+Shrubland
+
+Upland
+
+Grassland
+
+Scoria
+
+Grassland
+
+Drainage
+
+Bottomland
+
+Weighted Average
+
+Relative Density**
+
+Silver sagebrush | 0.06 |  |  | 0.28 | 0.02
+
+Big sagebrush | 0.63 | 0.39 | 0.35 | 0.11 | 0.43
+
+Fourwing saltbush |  | 0.03 |  |  | 0.02
+
+Black sagebrush |  | 0.06 | 0.18 |  | 0.05
+
+Rubber rabbitbrush | 0.19 | 0.13 |  |  | 0.13
+
+Douglas rabbitbrush |  | 0.27 | 0.18 |  | 0.21
+
+Wax currant |  |  | 0.05 |  | 0.00
+
+Skunkbrush sumac | 0.12 |  | 0.20 |  | 0.03
+
+Greasewood |  |  |  | 0.61 | 0.02
+
+Common snowberry |  | 0.12 | 0.04 |  | 0.09
+
+Full Shrub Total | 1.00 | 1.00 | 1.00 | 1.00 | 1.00
+
+Fringed sagewort* | 0.21 | 0.03 |  |  | 0.06
+
+Gardner’s saltbush* |  | 0.28 |  |  | 0.21
+
+Winterfat* |  |  |  | 0.08 | 0.00
+
+All Full Shrubs/m2* 1.20 0.80 0.30 0.20
+
+* excludes these subshrubs, which are not allowed to be included in Option I, II or III.
+
+** Calculated by summing across communities the individual species density times the percent eligible acreage of each community divided by 100
+
+Option II: Permit-wide full shrub density standard, no reduction in areal extent or density, composition based on premining full shrub density only (see Figure 2 for an illustration of this Option II).
+
+1. If 20 percent or more of the premine eligible land supports at least 1 shrub per square meter, no reduction in shrub density or areal extent shall be permitted.
+
+2. Compute the relative premining density of full shrub species based on a weighted average of the percent areal extent of all vegetation communities and their associated full shrub species present on eligible land. In this instance, one shrub patch seed mixture will be developed for the entire 20 percent areal extent.
+
+3. From the information calculated in step 2. above, identify the dominant premine full shrub species. This species then becomes the target postmine species within the postmine shrub patches.
+
+4. Compute the minimum density that the postmining target shrub (identified
+
+in step 3. above) must meet I order to achieve bond release under the standard. This is accomplished by applying the following equation:
+
+D[1/( N 1)]
+
+D is the postmining total shrub density (D is always ≤ 1.00). N is the number of primary
+
+shrub species existing in the premining communities as identified in step 2. above.
+
+Primary shrub species shall be defined as full shrub species which comprise at least 10 percent of the relative density of full shrubs.
+
+All primary shrub species shall be included in the shrub patch seed mixture.
+
+5. The postmining residual density is calculated by subtracting the minimum required density of the target species from 1.00.
+
+6. Residual density may be comprised of any premining primary species and other approved full shrub species. In addition, the following subshrub species may be counted towards up to one half of the residual density.
+
+Artemisia frigida fringed sagewort
+
+Atriplex gardneri/gordonii Gardners saltbush
+
+Ceratoides lanata winterfat
+
+Artemisia pedatifida birdfoot sagewort
+
+Artemisia spinescens bud sagewort
+
+FIGURE 2
+
+OPTION II: PERMIT-WIDE SHRUB DENSITY, NO DENSITY REDUCTION POSSIBLE
+
+COMPOSITION BASED ON FULL SHRUBS
+
+Note: No reduction of density is possible when 20 percent or more of the eligible acreage supports a premining total shrub density of over 1 shrub per square meter
+
+TABLE 1
+
+Vegetation Community | Number of Acres Affected Following Rule Approval | Percent Eligible Acreage | Premining Total Shrub Density per m2 (1) | Premining Total Shrub Number
+
+Number of Acres
+
+Affected Following
+
+Rule Approval
+
+Percent
+
+Eligible
+
+Acreage
+
+Premining Total
+
+Shrub Density
+
+per m2 (1)
+
+Premining Total
+
+Shrub Number
+
+Mixed Shrubland | 444.00 | 22.2 | 1.20 | 2,156,242
+
+Upland Grassland | 1426.00 | 71.3 | 0.80 | 4,616,818
+
+Scoria Grassland | 80.00 | 4.0 | 0.30 | 97,128
+
+Drainage Bottomland | 50.00 | 2.5 | 0.20 | 40,470
+
+Pastureland (2) | 300.00 | n/a | n/a | n/a
+
+ | Total Eligible Acreage              2000.00                        Premining No. of Shrubs     6,910,657 Total Acreage 2300.00 % Eligible/Total                  86.96
+
+Total Eligible Acreage 2000.00 Premining No. of Shrubs 6,910,657
+
+Total Acreage 2300.00
+
+% Eligible/Total 86.96
+
+ | (1) When the permit-wide standard is applied, premining density may be calculated from full shrubs only. (2) Pastureland excluded by regulation
+
+(1) When the permit-wide standard is applied, premining density may be calculated from full shrubs only.
+
+(2) Pastureland excluded by regulation
+
+TABLE 2
+
+Postmining          D*     Density     Density of        20% Relative Premining              Total           (1/N+1)     of      Approved      Acreage    Number of Density for Primary Shrubs          Shrub     N      Density of  Residual     Subshrubs    Reclaimed    Shrubs (≥ 10% Relative Density)         Density m2          Dominant   Shrubs     per m2      with      Established D*            per m2     per m2              Shrubs
+
+Postmining D* Density Density of 20%
+
+Relative Premining Total (1/N+1) of Approved Acreage Number of
+
+Density for Primary Shrubs Shrub N Density of Residual Subshrubs Reclaimed Shrubs
+
+(≥ 10% Relative Density) Density m2 Dominant Shrubs per m2 with Established
+
+D* per m2 per m2 Shrubs
+
+Big      Rubber    Douglas Sagebrush  Rabbitbrush  Rabbitbrush n/a       n/a       n/a     n/a      n/a      n/a       n/a      n/a         n/a       n/a n/a       n/a       n/a     n/a      n/a      n/a       n/a      n/a         n/a       n/a n/a       n/a       n/a     n/a      n/a      n/a       n/a      n/a         n/a       n/a n/a       n/a       n/a n/a      n/a      n/a       n/a      n/a         n/a       n/a 0.43      0.13      0.21 ← Numbers are weighted average relative density from Table 3
+
+Big Rubber Douglas
+
+Sagebrush Rabbitbrush Rabbitbrush
+
+n/a n/a n/a n/a n/a n/a n/a n/a n/a n/a
+
+n/a n/a n/a n/a n/a n/a n/a n/a n/a n/a
+
+n/a n/a n/a n/a n/a n/a n/a n/a n/a n/a
+
+n/a n/a n/a n/a n/a n/a n/a n/a n/a n/a
+
+0.43 0.13 0.21 ← Numbers are weighted average relative density from Table 3
+
+Dominant Species for this Option:                 BIG SAGEBRUSH Reduced Permit-wide Standard 100% at 1/m2            1.00      3    0.25     0.375     0.375            400.00   1,618,800 20 percent of eligible lands 400.00 Postmining No. of Shrubs 1,618,800 | Reduced Permit-wide Standard | 100% at 1/m2            1.00      3    0.25     0.375     0.375            400.00   1,618,800
+
+Dominant Species for this Option: BIG SAGEBRUSH
+
+Reduced Permit-wide Standard
+
+100% at 1/m2            1.00      3    0.25     0.375     0.375            400.00   1,618,800
+
+20 percent of eligible lands 400.00
+
+Postmining No. of Shrubs 1,618,800
+
+* D = Postmining Total Shrub Density (e.g. 1.0 * [1/(3+1)] = 0.25)
+
+TABLE 3 – Option II, Figure 2 continued
+
+Relative Density Information for Species Note: Relative density is calculated by number of individuals of each species divided by total number of individuals. The value of the dominant species for each type is shaded
+
+Relative Density Information for Species
+
+Note: Relative density is calculated by number of individuals of each species divided by total number of individuals.
+
+The value of the dominant species for each type is shaded
+
+Mixed Shrubland Upland Grassland Scoria Grassland Drainage Bottomland Weighted Average Relative Density** Silver sagebrush 0.06 0.28 0.02 Big sagebrush 0.63 0.39 0.35 0.11 0.43 Fourwing saltbush 0.03 0.02 Black sagebrush 0.06 0.18 0.05 Rubber rabbitbrush 0.19 0.13 0.13 Douglas rabbitbrush 0.27 0.18 0.21 Wax currant 0.05 0.00 Skunkbrush sumac 0.12 0.20 0.03 Greasewood 0.61 0.02 Common snowberry 0.12 0.04 0.09 Full Shrub Total 1.00 1.00 1.00 1.00 1.00 Fringed sagewort* 0.21 0.03 0.06 Gardner’s saltbush* 0.28 0.21 Winterfat* 0.08 0.00 All Full Shrubs/m2* 1.20      0.80      0.30       0.20 * excludes these subshrubs, which are not allowed to be included in Option I, II or III. ** Calculated by summing across communities the individual species density times the percent eligible acreage of each community divided by 100 |  | Mixed Shrubland | Upland Grassland | Scoria Grassland | Drainage Bottomland | Weighted Average Relative Density** | Silver sagebrush | 0.06 |  |  | 0.28 | 0.02 | Big sagebrush | 0.63 | 0.39 | 0.35 | 0.11 | 0.43 | Fourwing saltbush |  | 0.03 |  |  | 0.02 | Black sagebrush |  | 0.06 | 0.18 |  | 0.05 | Rubber rabbitbrush | 0.19 | 0.13 |  |  | 0.13 | Douglas rabbitbrush |  | 0.27 | 0.18 |  | 0.21 | Wax currant |  |  | 0.05 |  | 0.00 | Skunkbrush sumac | 0.12 |  | 0.20 |  | 0.03 | Greasewood |  |  |  | 0.61 | 0.02 | Common snowberry |  | 0.12 | 0.04 |  | 0.09 | Full Shrub Total | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | Fringed sagewort* | 0.21 | 0.03 |  |  | 0.06 | Gardner’s saltbush* |  | 0.28 |  |  | 0.21 | Winterfat* |  |  |  | 0.08 | 0.00
+
+ | Mixed Shrubland | Upland Grassland | Scoria Grassland | Drainage Bottomland | Weighted Average Relative Density**
+
+Mixed
+
+Shrubland
+
+Upland
+
+Grassland
+
+Scoria
+
+Grassland
+
+Drainage
+
+Bottomland
+
+Weighted Average
+
+Relative Density**
+
+Silver sagebrush | 0.06 |  |  | 0.28 | 0.02
+
+Big sagebrush | 0.63 | 0.39 | 0.35 | 0.11 | 0.43
+
+Fourwing saltbush |  | 0.03 |  |  | 0.02
+
+Black sagebrush |  | 0.06 | 0.18 |  | 0.05
+
+Rubber rabbitbrush | 0.19 | 0.13 |  |  | 0.13
+
+Douglas rabbitbrush |  | 0.27 | 0.18 |  | 0.21
+
+Wax currant |  |  | 0.05 |  | 0.00
+
+Skunkbrush sumac | 0.12 |  | 0.20 |  | 0.03
+
+Greasewood |  |  |  | 0.61 | 0.02
+
+Common snowberry |  | 0.12 | 0.04 |  | 0.09
+
+Full Shrub Total | 1.00 | 1.00 | 1.00 | 1.00 | 1.00
+
+Fringed sagewort* | 0.21 | 0.03 |  |  | 0.06
+
+Gardner’s saltbush* |  | 0.28 |  |  | 0.21
+
+Winterfat* |  |  |  | 0.08 | 0.00
+
+All Full Shrubs/m2* 1.20 0.80 0.30 0.20
+
+* excludes these subshrubs, which are not allowed to be included in Option I, II or III.
+
+** Calculated by summing across communities the individual species density times the percent eligible acreage of each community divided by 100
+
+Option III: Community-specific full shrub density standard (see Figure 3 for an illustration of this Option).
+
+1. Each eligible premining vegetation community serves as the basis for developing the required postmine density and areal extent. The percentage each community contributes to the total eligible land is multiplied by 20 percent to establish the number of acres required on the postmining landscape. The average number of full shrubs each community supported premine serves as the postmine average density for that particular community.
+
+2. Compute the relative premining dominance of all full shrub species within each eligible vegetation community. In this instance, one shrub patch seed mixture will be developed for each eligible vegetation community.
+
+3. From the information calculated in step 2. above, identify the dominant premine full shrub species within each eligible vegetation community. This species then becomes the target postmine species within a particular shrub patch corresponding to a specific vegetation community.
+
+4. Compute the minimum density that the postmining target shrub (identified
+
+in step 3. above) must meet in order to achieve bond release under the standard. This is accomplished by applying the following equation:
+
+D[1/( N 1)]
+
+D is the postmining total shrub density (D is always ≤ 1.00). N is the number of primary
+
+shrub species existing in the premining communities as identified in step 2. above.
+
+Primary shrub species shall be defined as full shrub species which comprise at least 10 percent of the relative density of full shrubs.
+
+All primary shrub species shall be included I the respective shrub patch seed mixtures.
+
+5. The postmining residual density is calculated by subtracting the minimum required density of the target species with each vegetation community from the total required density for that community.
+
+6. Residual density may be comprised of any premining primary species and any other approved full shrub species. In addition, the following subshrub species may be counted towards up to one half of the residual density with each community.
+
+Artemisia frigida fringed sagewort
+
+Atriplex gardneri/gordonii Gardners saltbush
+
+Ceratoides lanata winterfat
+
+Artemisia pedatifida birdfoot sagewort
+
+Artemisia spinescens bud sagewort
+
+OPTION III: COMMUNITY SPECIFIC SHRUB DENSITY – COMPOSITION BASED ON FULL SHRUBS ONLY
+
+V e g e t a tion Community | Number of Acres Affected Following Rule Approval | Percent Eligible Acreage | Premining Total Shrub Density per m 2 | Premining Total Shrub Number | Postmining Total Shrub Density m 2 “ D” | N | Dominant Species | D x (1/N+1) Density of Dominant per m 2 | Density of Residual Shrubs per m 2 | Approved Subshrubs per m 2 | 20 % Acreage Reclaimed w ith Shrubs | Number of Shrubs Established
+
+V e g e t a tion Community
+
+Number of Acres
+
+Affected Following
+
+Rule Approval
+
+Percent Eligible Acreage
+
+Premining Total Shrub Density per m 2
+
+Premining Total Shrub Number
+
+Postmining Total Shrub Density m 2 “ D”
+
+N
+
+Dominant Species
+
+D x (1/N+1)
+
+Density of Dominant per m 2
+
+Density of Residual Shrubs per m 2
+
+Approved Subshrubs per m 2
+
+20 %
+
+Acreage Reclaimed
+
+w ith Shrubs
+
+Number of Shrubs Established
+
+M i x e d Shrubland | 364 | 18 . 2 | 1 .20 | 1 ,767,730 | 1 .00 | 3 | B i g Sagebrush | 0 .25 | 0 .38 | 0 .38 | 72 . 8 0 | 29 4 ,622
+
+M i x e d Shrubland
+
+364
+
+18 . 2
+
+1 .20
+
+1 ,767,730
+
+1 .00
+
+3
+
+B i g Sagebrush
+
+0 .25
+
+0 .38
+
+0 .38
+
+72 . 8 0
+
+29 4 ,622
+
+Upland Grassland | 15 0 6 | 75 . 3 | 0 .80 | 4 ,875,826 | 0 .80 | 4 | B i g Sagebrush | 0 .16 | 0 .32 | 0 .32 | 30 1 .20 | 97 5 ,165
+
+Upland Grassland
+
+15 0 6
+
+75 . 3
+
+0 .80
+
+4 ,875,826
+
+0 .80
+
+4
+
+B i g Sagebrush
+
+0 .16
+
+0 .32
+
+0 .32
+
+30 1 .20
+
+97 5 ,165
+
+Scoria Grassland | 80 | 4 .0 | 0 .30 | 97 , 1 2 8 | 0 .30 | 4 | B i g Sagebrush | 0 .06 | 0 .12 | 0 .12 | 16 . 0 0 | 19 , 4 2 6
+
+Scoria Grassland
+
+80
+
+4 .0
+
+0 .30
+
+97 , 1 2 8
+
+0 .30
+
+4
+
+B i g Sagebrush
+
+0 .06
+
+0 .12
+
+0 .12
+
+16 . 0 0
+
+19 , 4 2 6
+
+Drainage Bottomland | 50 | 2 .5 | 0 .20 | 40 , 4 7 0 | 0 .20 | 3 | Gre a sewood | 0 .05 | 0 .08 | 0 .08 | 10 . 0 0 | 8 ,094
+
+Drainage Bottomland
+
+50
+
+2 .5
+
+0 .20
+
+40 , 4 7 0
+
+0 .20
+
+3
+
+Gre a sewood
+
+0 .05
+
+0 .08
+
+0 .08
+
+10 . 0 0
+
+8 ,094
+
+Pastureland (1) | 300 | n /a | n /a |  |  |  |  |  |  |  |  | 
+
+Pastureland (1)
+
+300
+
+n /a
+
+n /a
+
+Total Postmining Shrub Acres           400.00 Total Eligible Acreage 20 0 0         Premining No. of Shrubs           6,781,153                                                                                                         Postmining No. of Shrubs                                1,297,306 Total Acreage 2300 % Eligible/Total               87.0 (1) pastureland excluded by regulation * D = Postmining Total Shrub Density (e.g. 0.8 x [1(4+1)] = 0.16)
+
+Total Postmining Shrub Acres 400.00
+
+Total Eligible
+
+Acreage 20 0 0 Premining No. of Shrubs 6,781,153 Postmining No. of Shrubs 1,297,306
+
+Total Acreage 2300
+
+% Eligible/Total 87.0
+
+(1) pastureland excluded by regulation
+
+* D = Postmining Total Shrub Density (e.g. 0.8 x [1(4+1)] = 0.16)
+
+TABLE 2 – Option 3, Figure 3 continued
+
+R elative Density Information for Species – Full Shrub Only The value of the dominant species for each type is shaded. ■
+
+R elative Density Information for Species – Full Shrub Only
+
+The value of the dominant species for each type is shaded. ■
+
+ | M i x e d Shrubland | Upland Grassland | Scoria Grassland | Drainage Bottomland
+
+M i x e d Shrubland
+
+Upland Grassland
+
+Scoria Grassland
+
+Drainage Bottomland
+
+Silver sagebrush | 0 .06 |  |  | 0 .38
+
+Silver sagebrush
+
+0 .06
+
+0 .38
+
+B i g sagebrush | 0 .63 | 0 .39 | 0 .35 | 0 .11
+
+B i g sagebrush
+
+0 .63
+
+0 .39
+
+0 .35
+
+0 .11
+
+Fourwing saltbrush |  | 0.03 |  | 
+
+Fourwing saltbrush
+
+0.03
+
+Black sagebrush |  | 0.06 | 0.18 | 
+
+Black sagebrush
+
+0.06
+
+0.18
+
+Rubber rabbitbrush | 0.19 | 0.13 |  | 
+
+Rubber rabbitbrush
+
+0.19
+
+0.13
+
+Douglas rabbitbrush |  | 0.27 | 0.18 | 
+
+Douglas rabbitbrush
+
+0.27
+
+0.18
+
+Wax currant |  |  | 0.05 | 
+
+Wax currant
+
+0.05
+
+Skunkbrush sumac | 0.12 |  | 0.20 | 
+
+Skunkbrush sumac
+
+0.12
+
+0.20
+
+Greasewood |  |  |  | 0.51
+
+Greasewood
+
+0.51
+
+Common snowberry |  | 0.12 | 0.04 | 
+
+Common snowberry
+
+0.12
+
+0.04
+
+Full Shrub Total | 1.00 | 1.00 | 1.00 | 1.00
+
+Full Shrub Total
+
+1.00
+
+1.00
+
+1.00
+
+1.00
+
+Fringed sagewort* | 0.21 | 0.03 |  | 
+
+Fringed sagewort*
+
+0.21
+
+0.03
+
+Gardner’s saltbush* |  | 0.28 |  | 
+
+Gardner’s saltbush*
+
+0.28
+
+Winterfat* |  |  |  | 0.08
+
+Winterfat*
+
+0.08
+
+Number shrubs ≥ .1 | 3 | 4 | 4 | 3
+
+Number shrubs ≥ .1
+
+3
+
+4
+
+4
+
+3
+
+All Full Shrubs/m2 | 1.20 | 0.80 | 0.30 | 0.20
+
+All Full Shrubs/m2
+
+1.20
+
+0.80
+
+0.30
+
+0.20
+
+*excludes these subshrubs, which are not allowed to be included in Option I, II or III.
+
+*excludes these subshrubs, which are not allowed to be included in Option I, II or III.
+
+Option IV: Community-specific full shrub and approved subshrub density standard (see Figure 4 for an illustration of this Option)
+
+1. Each eligible premining vegetation community serves as the basis for developing the required postmine density and areal extent. The percentage each community contributes to the total eligible land is multiplied by 20 percent to establish the number of acres required on the postmining landscape. The average number of full shrubs and approved subshrubs each community supported premine serves as the postmine average density for that particular community.
+
+The following are the approved subshrubs which shall be included in calculating the premining density within each community:
+
+Artemisia frigida fringed sagewort
+
+Atriplex gardneri/gordonii Gardners saltbush
+
+Ceratoides lanata winterfat
+
+2. Compare the relative premining dominance of full shrub and approved subshrub species within each eligible vegetation community. In this instance, one shrub patch seed mixture will be developed for each eligible vegetation community.
+
+3. From the information calculated in step 2. above, identify the dominant premine full shrub or approved subshrub species with each eligible vegetation community. This species then becomes the target postmine species within a particular shrub patch corresponding to a specific vegetation community.
+
+4. Compute the minimum density that the postmining target shrub/approved
+
+subshrub (identified in step 3. above) must meet in order to achieve bond release under the standard. This is accomplished by applying the following equation:
+
+D[1/( N 1)]
+
+D is the postmining total shrub density (D is always ≤ 1.00). N is the number of primary shrub/approved subshrub species existing in the premining communities as identified in step 2. above. Primary shrub/approved subshrub species shall be defined as full shrub/approved subshrub species which comprise at least 10 percent of the relative density of full shrubs. However, in order to be considered primary species, fringed sagewort must comprise at least 20 percent of the relative shrub/approved subshrub composition.
+
+All primary shrub/approved subshrub species shall be included in the respective shrub patch seed mixtures.
+
+5. The postmining residual density is calculated by subtracting the minimum required density of the target species within each vegetation community from the total required density for that community.
+
+6. Residual density may be comprised of any premining primary full shrub/approved subshrub species and any other approved full shrub species. In addition, the following subshrub species may be counted towards up to one half of the residual density within each community.
+
+Artemisia frigida fringed sagewort Atriplex gardneri/gordonii Gardners saltbush Ceratoides lanata winterfat Artemisia pedatifida birdfoot sagewort Artemisia spinescens bud sagewort
+
+OPTION IV: COMMUNITY SPECIFIC SHRUB DENSITY – COMPOSITION BASED ON FULL SHRUBS AND APPROVED SUBSHRUBS
+
+TABLE 1
+
+V e g e t a tion Community | Number of Acres Affected Following Rule Approval | Percent Eligible Acreage | Premining Total Shrub Density per m 2 | Premining Total Shrub Number | Postmining Total Shrub Density m 2 “ D” | N | Dominant Species | D x (1/N+1) Density of Dominant per m 2 | Density of Residual Shrubs per m 2 | Approved Subshrubs per m 2 | 20 % Acreage Reclaimed w ith Shrubs | Number of Shrubs Established
+
+V e g e t a tion Community
+
+Number of Acres
+
+Affected Following
+
+Rule Approval
+
+Percent Eligible
+
+Acreage
+
+Premining Total
+
+Shrub Density per m 2
+
+Premining Total Shrub
+
+Number
+
+Postmining Total Shrub Density m 2 “ D”
+
+N
+
+Dominant Species
+
+D x (1/N+1)
+
+Density of Dominant per m 2
+
+Density of Residual
+
+Shrubs per m 2
+
+Approved Subshrubs per m 2
+
+20 %
+
+Acreage Reclaimed
+
+w ith
+
+Shrubs
+
+Number of Shrubs
+
+Established
+
+M i x e d Shrubland | 364 | 18 . 2 | 1 .40 | 2 ,062,351 | 1 .00 | 3 | B i g Sagebrush | 0 .25 | 0 .38 | 0 .38 | 72 . 8 0 | 29 4 ,622
+
+M i x e d Shrubland
+
+364
+
+18 . 2
+
+1 .40
+
+2 ,062,351
+
+1 .00
+
+3
+
+B i g Sagebrush
+
+0 .25
+
+0 .38
+
+0 .38
+
+72 . 8 0
+
+29 4 ,622
+
+Upland Grassland | 15 0 6 | 75 . 3 | 1 .10 | 6 ,704,260 | 1 .00 | 3 | B i g Sagebrush | 0 .16 | 0 .32 | 0 .32 | 30 1 .20 | 97 5 ,165
+
+Upland Grassland
+
+15 0 6
+
+75 . 3
+
+1 .10
+
+6 ,704,260
+
+1 .00
+
+3
+
+B i g Sagebrush
+
+0 .16
+
+0 .32
+
+0 .32
+
+30 1 .20
+
+97 5 ,165
+
+Scoria Grassland | 80 | 4 .0 | 0 .30 | 97 , 1 2 8 | 0 .30 | 4 | B i g Sagebrush | 0 .06 | 0 .12 | 0 .12 | 16 . 0 0 | 19 , 4 2 6
+
+Scoria Grassland
+
+80
+
+4 .0
+
+0 .30
+
+97 , 1 2 8
+
+0 .30
+
+4
+
+B i g Sagebrush
+
+0 .06
+
+0 .12
+
+0 .12
+
+16 . 0 0
+
+19 , 4 2 6
+
+Drainage Bottomland | 50 | 2 .5 | 0 .20 | 40 , 4 7 0 | 0 .20 | 3 | Gre a sewood | 0 .05 | 0 .08 | 0 .08 | 10 . 0 0 | 8 ,094
+
+Drainage Bottomland
+
+50
+
+2 .5
+
+0 .20
+
+40 , 4 7 0
+
+0 .20
+
+3
+
+Gre a sewood
+
+0 .05
+
+0 .08
+
+0 .08
+
+10 . 0 0
+
+8 ,094
+
+Pastureland (1) | 300 | n /a | n /a |  |  |  |  |  |  |  |  | 
+
+Pastureland (1)
+
+300
+
+n /a
+
+n /a
+
+Total Postmining Shrub Acres           400.00 Total Eligible                  2000    Premining Number of          8,904,209 Postmining No. of Shrubs            1,297,306 Acreage                                                          Shrubs Total Acreage                 2300 % Eligible/Total               87.0 (1) pastureland excluded by regulation * D = Postmining Total Shrub Density (e.g. 0.3 x [1(4+1)] = 0.06)
+
+Total Postmining Shrub Acres 400.00
+
+Total Eligible 2000 Premining Number of 8,904,209 Postmining No. of Shrubs 1,297,306 Acreage Shrubs
+
+Total Acreage 2300
+
+% Eligible/Total 87.0
+
+(1) pastureland excluded by regulation
+
+* D = Postmining Total Shrub Density (e.g. 0.3 x [1(4+1)] = 0.06)
+
+A complete proposal for evaluation of postmining shrub density should include:
+
+1. A commitment to provide a brief history of the methods employed to implant shrubs and the husbandry practices specifically related to shrub establishment and maintenance.
+
+2. Methods to identify shrub patches and to determine their areal distribution and extent.
+
+3. Proposed sampling methods for the determination of shrub density within the patches. This discussion should include number of samples.
+
+4. Proposed methods for documenting the presence and distribution of shrub species on all other lands jointly used by livestock and wildlife.
 
 For questions regarding the content or application of a specific rule, please contact the agency responsible for the rule. A directory of agencies is also available online. For questions about the rulemaking process, please send your questions and comments to Rules@wyo.gov .
